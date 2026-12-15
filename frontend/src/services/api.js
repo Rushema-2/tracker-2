@@ -1,5 +1,5 @@
-const API_URL = "https://tracker-2-b0ec.onrender.com/api";
 
+const API_URL = "https://tracker-2-b0ec.onrender.com/api";
 
 export const apiRequest = async (endpoint, options = {}) => {
   const token = localStorage.getItem("token");
@@ -13,24 +13,34 @@ export const apiRequest = async (endpoint, options = {}) => {
     },
   });
 
-  const data = await response.json();
+  const responseText = await response.text();
+
+  let data;
+
+  try {
+    data = responseText ? JSON.parse(responseText) : {};
+  } catch {
+    throw new Error(
+      `Server returned an invalid response (HTTP ${response.status}). Check your Render backend.`
+    );
+  }
 
   if (!response.ok) {
-    throw new Error(data.message || "Something went wrong");
+    throw new Error(data.message || `Request failed: ${response.status}`);
   }
 
   return data;
 };
 
 // Authentication
-export const registerUser = async (userData) => {
+export const registerUser = (userData) => {
   return apiRequest("/auth/register", {
     method: "POST",
     body: JSON.stringify(userData),
   });
 };
 
-export const loginUser = async (credentials) => {
+export const loginUser = (credentials) => {
   return apiRequest("/auth/login", {
     method: "POST",
     body: JSON.stringify(credentials),
