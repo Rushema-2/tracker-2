@@ -1,4 +1,4 @@
-const API_URL = "/api";
+const API_URL = "https://tracker-2-b0ec.onrender.com/api";
 
 
 export const apiRequest = async (endpoint, options = {}) => {
