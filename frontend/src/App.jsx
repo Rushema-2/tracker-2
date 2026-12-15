@@ -64,6 +64,15 @@ function formatMoney(amount) {
   return new Intl.NumberFormat("en-RW").format(amount) + " RWF";
 }
 
+function getTodayLocalDate() {
+  const today = new Date();
+  const year = today.getFullYear();
+  const month = String(today.getMonth() + 1).padStart(2, "0");
+  const day = String(today.getDate()).padStart(2, "0");
+
+  return `${year}-${month}-${day}`;
+}
+
 function mapGoal(goal) {
   return {
     id: goal._id,
@@ -186,9 +195,21 @@ const addGoal = async (e) => {
   e.preventDefault();
 
   const amount = Number(targetAmount);
+  const today = getTodayLocalDate();
 
-  if (!goalName.trim() || !targetAmount || !deadline || !Number.isFinite(amount) || amount <= 0) {
+  if (
+    !goalName.trim() ||
+    !targetAmount ||
+    !deadline ||
+    !Number.isFinite(amount) ||
+    amount <= 0
+  ) {
     setGoalError("Please fill in all fields with valid values.");
+    return;
+  }
+
+  if (deadline < today) {
+    setGoalError("Deadline cannot be in the past.");
     return;
   }
 
@@ -215,7 +236,6 @@ const addGoal = async (e) => {
     setGoalLoading(false);
   }
 };
-
 
   const handleDeposit = async (e) => {
     e.preventDefault();
@@ -828,14 +848,13 @@ const addGoal = async (e) => {
 
       <label htmlFor="goal-deadline">Deadline</label>
       <input
-        id="goal-deadline"
-        type="date"
-        value={deadline}
-        onChange={(e) => setDeadline(e.target.value)}
-        min={new Date().toISOString().split("T")[0]}
-        required
-      />
-
+  id="goal-deadline"
+  type="date"
+  value={deadline}
+  onChange={(e) => setDeadline(e.target.value)}
+  min={getTodayLocalDate()}
+  required
+/>
       <button
         type="submit"
         className="primary-button"
