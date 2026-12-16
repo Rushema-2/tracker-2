@@ -133,7 +133,7 @@ function Auth({ onAuth }) {
             />
           </div>
 
-          <div className="auth-field">
+          <div className="auth-field" >
             <label htmlFor="password">Password</label>
             <input
               id="password"
