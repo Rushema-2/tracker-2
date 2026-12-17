@@ -4,17 +4,17 @@
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: #080d19;
+  background: #0b0d12;
 }
 
 .auth-card {
   width: 100%;
   max-width: 440px;
   padding: 40px;
-  background: #111b2c;
-  border: 1px solid #263449;
+  background: #171b24;
+  border: 1px solid #303744;
   border-radius: 18px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
 }
 
 .auth-brand {
@@ -30,7 +30,7 @@
   height: 42px;
   display: grid;
   place-items: center;
-  background: #00e6a0;
+  background: #60a5fa;
   color: #080d19;
   border-radius: 12px;
   font-size: 24px;
@@ -44,7 +44,7 @@
 }
 
 .auth-brand h2 span {
-  color: #00e6a0;
+  color: #60a5fa;
 }
 
 .auth-heading {
@@ -78,29 +78,30 @@
 .auth-field input {
   width: 100%;
   padding: 14px 15px;
-  background: #080d19;
-  border: 1px solid #34445a;
+  background: #171b24;
+  border: 1px solid #394353;
   border-radius: 9px;
   color: #fff;
   outline: none;
   font-size: 14px;
   box-sizing: border-box;
-  transition: border-color 0.2s;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .auth-field input:focus {
-  border-color: #00e6a0;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.12);
 }
 
 .auth-field input::placeholder {
-  color: #718096;
+  color: #8792a3;
 }
 
 .auth-submit {
   width: 100%;
   padding: 14px;
   margin-top: 8px;
-  background: #00e6a0;
+  background: #60a5fa;
   color: #080d19;
   border: none;
   border-radius: 9px;
@@ -111,7 +112,7 @@
 }
 
 .auth-submit:hover {
-  background: #00c98b;
+  background: #3b82f6;
   transform: translateY(-1px);
 }
 
@@ -143,7 +144,7 @@
   padding: 0;
   background: none;
   border: none;
-  color: #00e6a0;
+  color: #60a5fa;
   font-weight: 700;
   cursor: pointer;
 }
@@ -161,3 +162,50 @@
     font-size: 23px;
   }
 }
+
+/* SAVEWISE KHAKI AUTH THEME */
+
+.auth-page {
+  background: #B8A77A !important;
+  color: #17251f !important;
+}
+
+.auth-card {
+  background: #8A7958 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #756849 !important;
+}
+
+.auth-card h1,
+.auth-card h2,
+.auth-card p,
+.auth-card label {
+  color: #FFFFFF !important;
+}
+
+.auth-card input {
+  background: #173D32 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #315747 !important;
+}
+
+.auth-card input::placeholder {
+  color: #C5D5CB !important;
+}
+
+.auth-card button {
+  background: #60A5FA !important;
+  color: #102033 !important;
+}
+
+.auth-card button:hover {
+  background: #3B82F6 !important;
+}
+
+
+/* CHARCOAL SILVER AUTH BACKGROUND */
+
+.auth-page {
+  background: #6F7780 !important;
+}
+

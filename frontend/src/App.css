@@ -8,24 +8,24 @@
 :root {
   font-family: 'DM Sans', sans-serif;
 
-  --bg: #f3f4f6;
-  --white: #ffffff;
-  --surface: #ffffff;
-  --surface-soft: #f8f9fb;
+  --bg: #0b0d12;
+  --white: #171b24;
+  --surface: #171b24;
+  --surface-soft: #202631;
 
-  --dark: #252a31;
-  --dark-soft: #343b45;
-  --text: #303741;
-  --muted: #7b8490;
+  --dark: #f3f4f6;
+  --dark-soft: #d1d5db;
+  --text: #e5e7eb;
+  --muted: #a4afc0;
 
-  --green: #16a085;
-  --green-dark: #10836c;
-  --green-light: #e5f5f1;
+  --green: #60a5fa;
+  --green-dark: #3b82f6;
+  --green-light: #1e3550;
 
   --red: #dc6262;
   --red-light: #fff0f0;
 
-  --border: #e3e7eb;
+  --border: #303744;
   --shadow: 0 6px 24px rgba(31, 41, 55, 0.055);
   --shadow-hover: 0 12px 30px rgba(31, 41, 55, 0.09);
 
@@ -181,7 +181,7 @@ textarea {
 }
 
 .nav-item:hover {
-  background: #f1f6f5;
+  background: #202b3b;
   color: var(--green);
   transform: translateX(3px);
 }
@@ -276,7 +276,7 @@ textarea {
   width: 40px;
   height: 40px;
 
-  background: #e1f3ee;
+  background: #1e3550;
   color: var(--green-dark);
 
   display: grid;
@@ -414,7 +414,7 @@ textarea {
 }
 
 .secondary-button {
-  background: #edf0f3;
+  background: #252d39;
   color: var(--dark);
   border: 1px solid var(--border);
   border-radius: 9px;
@@ -425,7 +425,7 @@ textarea {
 }
 
 .secondary-button:hover {
-  background: #e2e7eb;
+  background: #303b4b;
 }
 
 .delete-button {
@@ -467,14 +467,14 @@ textarea {
 }
 
 .stat-card:hover {
-  border-color: #a8d9cd;
+  border-color: #3b82f6;
   transform: translateY(-3px);
   box-shadow: var(--shadow-hover);
 }
 
 .main-stat {
-  background: linear-gradient(135deg, #e0f3ee, #f5fbf9);
-  border-color: #c2e7dc;
+  background: linear-gradient(135deg, #202b3b, #171b24);
+  border-color: #303f55;
 }
 
 .stat-top {
@@ -635,14 +635,14 @@ textarea {
 .progress-track {
   width: 100%;
   height: 7px;
-  background: #e6eaee;
+  background: #303744;
   border-radius: 20px;
   overflow: hidden;
 }
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #16a085, #49c9a9);
+  background: linear-gradient(90deg, #60a5fa, #93c5fd);
   border-radius: 20px;
   transition: width 0.5s ease;
 }
@@ -765,7 +765,7 @@ textarea {
 
 .goal-card:hover {
   transform: translateY(-5px);
-  border-color: #a8d9cd;
+  border-color: #3b82f6;
   box-shadow: var(--shadow-hover);
 }
 
@@ -778,7 +778,7 @@ textarea {
 
   margin-bottom: 18px;
 
-  border: 1px solid #d2eee6;
+  border: 1px solid #354b66;
   border-radius: 15px;
 
   background: var(--green-light);
@@ -807,13 +807,13 @@ textarea {
   overflow: hidden;
   border-radius: 20px;
 
-  background: #e6eaee;
+  background: #303744;
 }
 
 .goal-card .progress-fill {
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, #16a085, #49c9a9);
+  background: linear-gradient(90deg, #60a5fa, #93c5fd);
 }
 
 .goal-card .goal-amounts {
@@ -862,13 +862,13 @@ textarea {
 .goal-card .text-button {
   color: var(--green);
   background: var(--green-light);
-  border: 1px solid #cce9e1;
+  border: 1px solid #354b66;
 }
 
 .goal-card .secondary-button {
   color: var(--dark);
-  background: #f0f2f5;
-  border: 1px solid #dfe4e9;
+  background: #252d39;
+  border: 1px solid #394353;
 }
 
 .goal-card .delete-button {
@@ -972,10 +972,10 @@ textarea {
   width: 100%;
   padding: 13px;
 
-  border: 1px solid #dce2e8;
+  border: 1px solid #394353;
   border-radius: 9px;
 
-  background: #f8f9fa;
+  background: #171b24;
   color: var(--dark);
 
   outline: none;
@@ -1233,13 +1233,13 @@ button:focus-visible {
   min-height: 75vh;
   padding: 30px;
   background: #fff;
-  border: 1px solid #e5e9ed;
+  border: 1px solid #303744;
   border-radius: 18px;
 }
 
 .standalone-goal-details .panel-heading {
   padding-bottom: 22px;
-  border-bottom: 1px solid #edf0f2;
+  border-bottom: 1px solid #303744;
   margin-bottom: 30px;
 }
 
@@ -1248,7 +1248,7 @@ button:focus-visible {
   margin: 0 auto;
   padding: 30px;
   background: #f8f9fb;
-  border: 1px solid #e5e9ed;
+  border: 1px solid #303744;
   border-radius: 18px;
   text-align: center;
 }
@@ -1279,7 +1279,7 @@ button:focus-visible {
 .goal-details-progress {
   padding: 22px;
   background: #fff;
-  border: 1px solid #e5e9ed;
+  border: 1px solid #303744;
   border-radius: 14px;
   text-align: left;
   margin-bottom: 22px;
@@ -1299,20 +1299,20 @@ button:focus-visible {
 }
 
 .goal-details-progress-heading strong {
-  color: #16a085;
+  color: #60a5fa;
   font-size: 17px;
 }
 
 .goal-details-progress .progress-track {
   height: 12px;
-  background: #e8ecea;
+  background: #303744;
   border-radius: 20px;
   overflow: hidden;
 }
 
 .goal-details-progress .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #16a085, #45c7a8);
+  background: linear-gradient(90deg, #60a5fa, #93c5fd);
   border-radius: 20px;
 }
 
@@ -1326,7 +1326,7 @@ button:focus-visible {
 .goal-detail-stat {
   padding: 22px 15px;
   background: #fff;
-  border: 1px solid #e5e9ed;
+  border: 1px solid #303744;
   border-radius: 14px;
   text-align: left;
 }
@@ -1346,7 +1346,7 @@ button:focus-visible {
 }
 
 .goal-detail-stat.saved-stat h3 {
-  color: #16a085;
+  color: #60a5fa;
 }
 
 .goal-detail-stat.remaining-stat h3 {
@@ -1359,7 +1359,7 @@ button:focus-visible {
   align-items: center;
   padding: 20px;
   background: #fff;
-  border: 1px solid #e5e9ed;
+  border: 1px solid #303744;
   border-radius: 14px;
 }
 
@@ -1396,3 +1396,175 @@ button:focus-visible {
     gap: 10px;
   }
 }
+
+
+/* SAVEWISE DARK THEME FINISH */
+body, .app-container {
+  background: #0b0d12;
+  color: #f3f4f6;
+}
+
+.sidebar, .main-content .panel,
+.stat-card, .goal-card, .goal-form,
+.standalone-goal-details {
+  background: #171b24;
+  color: #f3f4f6;
+}
+
+.help-card {
+  display: none !important;
+}
+
+.sidebar {
+  border-color: #303744;
+}
+
+.nav-item {
+  color: #a4afc0;
+}
+
+.nav-item:hover, .nav-item.active {
+  background: #1e3550;
+  color: #60a5fa;
+}
+
+.topbar h1, .dashboard-intro h2,
+.panel-heading h3, .goal-card h3,
+.stat-card h2, .profile h4,
+.goal-form h2, .standalone-goal-details h2 {
+  color: #f3f4f6;
+}
+
+.goal-form input, .auth-field input {
+  background: #171b24;
+  color: #f3f4f6;
+  border-color: #394353;
+}
+
+.goal-form label {
+  color: #d1d5db;
+}
+
+.secondary-button {
+  background: #252d39;
+  color: #f3f4f6;
+  border-color: #394353;
+}
+
+.goal-card .secondary-button:hover {
+  background: #303b4b;
+}
+
+.goal-icon, .transaction-icon {
+  background: #252d39;
+}
+
+.main-stat {
+  background: #202b3b;
+  border-color: #354b66;
+}
+
+.goal-details-progress,
+.goal-detail-stat,
+.goal-details-deadline,
+.standalone-goal-details .goal-details {
+  background: #171b24;
+  border-color: #303744;
+}
+
+.goal-details-progress-heading span,
+.goal-detail-stat span,
+.goal-details-deadline span {
+  color: #a4afc0;
+}
+
+.goal-details-deadline strong {
+  color: #f3f4f6;
+}
+
+.progress-track {
+  background: #303744;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline-color: #60a5fa;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    background: #171b24;
+  }
+}
+
+/* SAVEWISE KHAKI AND DARK GREEN THEME */
+
+body,
+.app-container,
+.main-content {
+  background: #B8A77A !important;
+  color: #17251f !important;
+}
+
+.sidebar {
+  background: #173D32 !important;
+  color: #F3F4F6 !important;
+  border-color: #315747 !important;
+}
+
+.stat-card,
+.goal-card,
+.goal-form,
+.main-content .panel,
+.standalone-goal-details {
+  background: #8A7958 !important;
+  color: #FFFFFF !important;
+  border-color: #756849 !important;
+}
+
+.topbar h1,
+.dashboard-intro h2,
+.panel-heading h3,
+.goal-card h3,
+.stat-card h2,
+.goal-form h2,
+.standalone-goal-details h2 {
+  color: #FFFFFF !important;
+}
+
+.nav-item {
+  color: #F3F4F6 !important;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #285744 !important;
+  color: #60A5FA !important;
+}
+
+.goal-form input,
+.goal-form select,
+.goal-form textarea {
+  background: #173D32 !important;
+  color: #FFFFFF !important;
+  border-color: #315747 !important;
+}
+
+.goal-form label {
+  color: #FFFFFF !important;
+}
+
+.help-card {
+  display: none !important;
+}
+
+
+/* CHARCOAL SILVER PAGE BACKGROUND */
+
+body,
+.app-container,
+.main-content {
+  background: #6F7780 !important;
+}
+
